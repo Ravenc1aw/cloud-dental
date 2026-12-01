@@ -7,7 +7,7 @@ document.getElementById('site-header').innerHTML = `
 <div class="container"><nav class="nav" id="nav" aria-label="Main">
   <a class="logo" href="index.html">cloud dental<small>A little care goes a long way</small></a>
   <button class="menu-btn" id="menu" aria-expanded="false">Menu</button>
-  <ul>${link('services.html','Our services')}${link('work.html','Our work')}${link('contact.html','Get in touch')}</ul>
+  <ul>${link('services.html','Our services')}${link('work.html','Our work')}${link('contact.html','Get in touch')}<li class="m-only"><a class="btn sm" href="book.html">Book a visit ${A}</a></li></ul>
   <a class="btn" href="book.html">Book a visit ${A}</a>
 </nav></div>`;
 
